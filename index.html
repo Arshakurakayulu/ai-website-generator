@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Website Generator</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>🤖 AI Website Generator</h1>
+        <p>Create a complete website using AI</p>
+    </header>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Left Side -->
+        <div class="input-section">
+
+            <h2>Generate Website</h2>
+
+            <label>Website Type</label>
+
+            <select>
+                <option>Portfolio</option>
+                <option>Business</option>
+                <option>Restaurant</option>
+                <option>College</option>
+                <option>Hospital</option>
+                <option>E-Commerce</option>
+                <option>Travel</option>
+                <option>Blog</option>
+                <option>Gym</option>
+                <option>School</option>
+            </select>
+
+            <label>Describe Your Website</label>
+
+            <textarea
+                rows="10"
+                placeholder="Example:
+Create a modern college website with hero section, about, courses, gallery, contact and footer. Use blue and white colors.">
+            </textarea>
+
+            <button id="generateBtn">
+                🚀 Generate Website
+            </button>
+            <h3 style="color:red;">TEST BUTTON</h3>
+            <button id="downloadBtn">
+                📥 Download Website
+            </button>
+        </div>
+
+        <!-- Right Side -->
+        <div class="preview-section">
+
+            <h2>Generated Website Preview</h2>
+
+            <iframe
+                id="previewFrame"
+                class="preview-box"
+                title="Website Preview">
+            </iframe>
+
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

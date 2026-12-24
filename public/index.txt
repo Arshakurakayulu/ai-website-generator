@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Website Generator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>AI Website Generator</h2>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Generate</a></li>
+            <li><a href="#">Preview</a></li>
+            <li><a href="#">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+
+        <h1>Create Websites Using AI</h1>
+
+        <p>
+            Describe your dream website and let AI generate
+            professional content instantly.
+        </p>
+
+    </section>
+
+    <!-- Generator Section -->
+
+    <section class="generator">
+
+        <h2>Generate Website</h2>
+
+        <label>Website Type</label>
+
+        <select>
+
+            <option>Portfolio</option>
+            <option>Business</option>
+            <option>Restaurant</option>
+            <option>College</option>
+            <option>Personal Blog</option>
+
+        </select>
+
+        <label>Select Theme</label>
+
+        <div class="theme">
+
+            <input type="radio" name="theme"> Light
+
+            <input type="radio" name="theme"> Dark
+
+        </div>
+
+        <label>Describe Your Website</label>
+
+        <textarea
+        rows="8"
+        placeholder="Example:
+Create a Portfolio Website for an MCA Student.
+Include About, Skills, Projects and Contact."
+        ></textarea>
+
+        <button id="generateBtn">
+
+            Generate Website
+
+        </button>
+
+    </section>
+
+    <!-- Preview -->
+
+    <section class="preview">
+
+        <h2>Generated Website Preview</h2>
+
+        <div class="preview-box">
+
+            AI Generated Website will appear here...
+
+        </div>
+
+    </section>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

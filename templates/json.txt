@@ -1,0 +1,60 @@
+'''
+JSON stands for JavaScript Object Notation.
+It is a lightweight format used to store and exchange data between applications.
+
+1. To exchange data between frontend and backend.
+2. To send and receive API responses.
+3. To store structured data.
+4. To communicate between different programming languages.
+
+'''
+1. What is JSON?
+JSON stands for JavaScript Object Notation.
+
+JSON is a format used to represent and exchange data between different applications.
+
+Imagine you order food using Swiggy.
+
+You open the app and select:
+- Food: Chicken Biryani
+- Quantity: 2
+- Price: ₹300
+How does the Swiggy application send your order details to its backend server?
+
+It can send the data in JSON format.
+
+Python function	Purpose:
+json.dumps()	Python dictionary → JSON string
+json.loads()	JSON string → Python dictionary
+json.dump()	Save Python data into JSON file
+json.load()	Read JSON file into Python data
+
+import json
+
+data = {
+    "name": ["Arsha", "bunty", "bittu", "leo"],
+    "age": [100, 200, 300, 100]
+}
+
+# 1. Save dictionary into JSON file
+with open("student.json", "w") as file:
+    json.dump(data, file)
+
+# 2. Read JSON file
+with open("student.json", "r") as file:
+    result = json.load(file)
+
+print(result)
+
+# 3. Access names
+print(result["name"])
+
+# 4. Convert dictionary into JSON string
+s = json.dumps(data)
+print(s)
+
+# 5. Convert JSON string into Python dictionary
+d = json.loads(s)
+print(d)
+
+

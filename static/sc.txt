@@ -1,0 +1,35 @@
+const generateBtn = document.querySelector(".generate-btn");
+
+generateBtn.addEventListener("click", async () => {
+
+    const websiteType = document.getElementById("website-type").value;
+    const theme = document.querySelector('input[name="theme"]:checked').value;
+    const description = document.getElementById("description").value;
+
+    if (description.trim() === "") {
+        alert("Please enter website description!");
+        return;
+    }
+
+    document.querySelector(".preview-box").innerHTML =
+        "<h2>Generating...</h2><p>Please wait...</p>";
+
+    const response = await fetch("/generate", {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+            websiteType,
+            theme,
+            description
+        })
+    });
+
+    const data = await response.json();
+
+    document.querySelector(".preview-box").innerHTML = `
+        <h2>${data.title}</h2>
+        <p>${data.content}</p>
+    `;
+});

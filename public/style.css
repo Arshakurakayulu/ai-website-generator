@@ -1,0 +1,253 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+}
+
+/* Navigation */
+
+nav{
+    background:#1e3a8a;
+    color:white;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 50px;
+}
+
+nav ul{
+
+    display:flex;
+
+    list-style:none;
+
+}
+
+nav ul li{
+
+    margin-left:30px;
+
+}
+
+nav ul li a{
+
+    text-decoration:none;
+
+    color:white;
+
+    font-size:18px;
+
+}
+
+/* Hero */
+
+.hero{
+
+    text-align:center;
+
+    padding:60px;
+
+}
+
+.hero h1{
+
+    font-size:45px;
+
+    color:#1e3a8a;
+
+}
+
+.hero p{
+
+    margin-top:20px;
+
+    font-size:18px;
+
+    color:#555;
+
+}
+
+/* Generator */
+
+.generator{
+
+    width:70%;
+
+    margin:auto;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:10px;
+
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+
+}
+
+.generator h2{
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+}
+
+.generator label{
+
+    display:block;
+
+    margin-top:20px;
+
+    font-weight:bold;
+
+}
+
+.generator select{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-top:10px;
+
+}
+
+.theme{
+
+    margin-top:10px;
+
+}
+
+textarea{
+
+    width:100%;
+
+    margin-top:10px;
+
+    padding:15px;
+
+    resize:none;
+
+}
+
+button{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-top:30px;
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    font-size:18px;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+}
+
+button:hover{
+
+    background:#1d4ed8;
+
+}
+
+/* Preview */
+
+.preview{
+
+    width:70%;
+
+    margin:50px auto;
+
+}
+
+.preview h2{
+
+    text-align:center;
+
+}
+
+.preview-box{
+
+    margin-top:20px;
+
+    background:white;
+
+    min-height:250px;
+
+    border-radius:10px;
+
+    padding:30px;
+
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+
+}
+
+body.dark .hero h1,
+body.dark .hero p,
+body.dark .generator h2,
+body.dark .preview h2,
+body.dark label {
+    color: white;
+}
+
+body.dark select,
+body.dark textarea {
+    background: #475569;
+    color: white;
+    border: 1px solid white;
+}
+
+body.dark textarea::placeholder {
+    color: #d1d5db;
+}
+
+body.dark nav {
+    background: #0f172a;
+}
+body.dark {
+    background: #1e293b;
+    color: white;
+}
+
+body.dark .generator,
+body.dark .preview-box {
+    background: #334155;
+    color: white;
+}
+
+body.dark .hero h1,
+body.dark .hero p,
+body.dark .generator h2,
+body.dark label,
+body.dark .preview h2 {
+    color: white;
+}
+
+body.dark textarea,
+body.dark select {
+    background: #475569;
+    color: white;
+    border: 1px solid white;
+}
+
+body.dark textarea::placeholder {
+    color: #d1d5db;
+}

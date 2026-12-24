@@ -1,0 +1,37 @@
+<html>
+<head>
+<title>multi media</title>
+<script>
+
+function playpause(){
+v=document.getElementById("video");
+if(v.paused){
+v.play();
+}
+else{
+v.pause();
+}
+}
+function makeBIg(){
+v=document.getElementById("video");
+v.width=1000;
+}
+
+</script>
+</head>
+<body>
+<div>
+<button onclick="playpause()">play/pase</button>
+<button onclick="makeBIg()">makebig</button>
+</div>
+<br>
+<video id="video" width="300px">
+<source src="file:///C:/playing.mp4">
+</video >
+<br>
+<audio width="200px">
+<source src="file:///C:/vid.mp4">
+</audio>
+
+</body>
+</html>

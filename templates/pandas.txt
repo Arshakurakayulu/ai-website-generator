@@ -1,0 +1,81 @@
+#pandas is library used for data manupulations and data analysis
+'''
+1. Read Excel and CSV files.
+2. Create tables.
+3. Filter data.
+4. Sort data.
+5. Find missing values.
+6. Calculate sum, average, maximum and minimum.
+'''
+
+import pandas as pd
+data=[102,203,404,4404]
+df=pd.DataFrame(data)
+print(df)
+data={
+    "name":["Arsha","bunty","bittu","leo"],
+    "age":[100,200,300,100]
+}
+df=pd.DataFrame(data)
+print(df.sort_values(by="age",ascending=True))
+
+Matplotlib:
+Matplotlib is a Python library used to create graphs, charts and data visualizations.
+import matplotlib.pyplot as plt
+name=["arsha","bittu","rosie"]
+age=[20,30,50]
+plt.bar(name,age)
+plt.xlabel("student name")
+plt.ylabel("student age")
+plt.title("student details")
+plt.savefig('student.png')
+plt.show()
+
+Numpys:
+NumPy (Numerical Python) is a Python library used to perform mathematical and numerical operations efficiently.
+NumPy helps you work with numbers, arrays, matrices and mathematical calculations.
+
+Topics:
+1. Arrays
+2. Array indexing and slicing
+3. Array operations
+4. Shape and dimensions
+5. Reshaping
+6. Matrix operations
+7. Mean, median and standard deviation
+
+working:
+A. Creating an array
+B. Addition
+C. Finding maximum and minimum
+D. Finding average
+
+Function	         Purpose
+np.array()	        Create an array
+np.zeros()	        Create array filled with zeros
+np.ones()	        Create array filled with ones
+np.arange()	        Generate a sequence
+np.random.rand()	Generate random values
+
+import numpy as np
+a=np.array([10,203,30,30])
+a=a+12
+print(a)
+
+
+
+working of Apis:
+Real-life analogy
+
+Imagine ordering food from a restaurant.
+
+Restaurant	        Django API
+
+Restaurant address	URL endpoint
+Chef prepares food	Views executes logic
+Food served	        JSON response
+
+
+
+Views = Brain of your API (the work it performs).
+

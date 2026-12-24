@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Website History</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body class="history-page">
+
+<header>
+
+    <h1>
+        <i class="fa-solid fa-clock-rotate-left"></i>
+        Website History
+    </h1>
+
+    <p>
+        View and manage all AI generated websites
+    </p>
+
+</header>
+
+<div class="history-container">
+
+    <div class="history-top">
+
+        <h2>
+
+            Saved Websites
+
+        </h2>
+
+        <a href="/" class="back-btn">
+
+            <i class="fa-solid fa-arrow-left"></i>
+
+            Back
+
+        </a>
+
+    </div>
+
+   
+
+    <div class="cards">
+
+        {% for website in websites %}
+
+        <div class="history-card">
+
+            <div class="card-info">
+
+                <h3>
+
+                    {{ website["website_name"] }}
+
+                </h3>
+
+                <p>
+
+                    <strong>Type :</strong>
+
+                    {{ website["website_type"] }}
+
+                </p>
+
+                <p>
+
+                    <strong>Generated :</strong>
+
+                    {{ website["created_at"] }}
+
+                </p>
+
+            </div>
+
+           <div class="card-buttons">
+
+    <a href="/view/{{ website['id'] }}" class="view-btn">
+        👁 View
+    </a>
+
+    <a href="/download_saved/{{ website['id'] }}" class="download-btn">
+        📥 Download
+    </a>
+
+    <a href="/delete/{{ website['id'] }}"
+       class="delete-btn"
+       onclick="return confirm('Delete this website?')">
+        🗑 Delete
+    </a>
+
+</div>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

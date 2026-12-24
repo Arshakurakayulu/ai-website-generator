@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Website Generator</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>🤖 Generating a website using AI</h1>
+        <p>Create a complete website using AI</p>
+    </header>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Left Side -->
+        <div class="input-section">
+
+            <h2>Generate Website</h2>
+            <label>Website Name</label>
+
+      <input
+         type="text"
+         id="websiteName"
+           placeholder="Enter website name">
+            <label>Website Type</label>
+
+            <select>
+                <option>Portfolio</option>
+                <option>Business</option>
+                <option>Restaurant</option>
+                <option>College</option>
+                <option>Hospital</option>
+                <option>E-Commerce</option>
+                <option>Travel</option>
+                <option>Blog</option>
+                <option>Gym</option>
+                <option>School</option>
+            </select>
+
+            <label>Describe Your Website</label>
+
+           <textarea
+    rows="10"
+    placeholder="Example: Create a modern college website with hero section, about, courses, gallery, contact and footer. Use blue and white colors."></textarea>
+
+            <button id="generateBtn">
+                🚀 Generate Website
+            </button>
+            
+            <button id="downloadBtn">
+                📥 Download Website
+            </button>
+        </div>
+
+        <!-- Right Side -->
+        <div class="preview-section">
+
+    
+     <div class="preview-header">
+
+    <h2>
+        🌐 Live Website Preview
+    </h2>
+
+    <button id="historyBtn">
+        📜 History
+    </button>
+
+</div>
+    <div id="previewPlaceholder" class="preview-box">
+
+    <div class="empty-preview">
+
+        <h2>🚀 Your website preview will appear here.</h2>
+
+    </div>
+
+</div>
+
+
+
+    <iframe
+        id="previewFrame"
+        class="preview-box"
+        title="Website Preview"
+        style="display:none;">
+    </iframe>
+
+</div>
+
+    </div>
+<footer>
+    <p>© 2026 AI Website Generator | Built with Flask & Gemini AI | Developed by Arsha Kurakayulu</p>
+</footer>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
