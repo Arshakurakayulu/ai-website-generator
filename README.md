@@ -1,63 +1,141 @@
 # AI Website Generator
-AI-powered website generation using Python Flask and Gemini API.
 
 ## Project Overview
-AI Website Generator is a web-based application that uses Generative AI to automatically create websites based on user requirements.
 
-Users can enter a website name, select a website category, and provide a description. The application uses Google's Gemini API to generate HTML, CSS, and JavaScript code.
+AI Website Generator is a web-based application that uses Generative AI to automatically generate websites based on user requirements.
+
+Users can enter a website name, select a website category, and provide a description. The application uses Google's Gemini API to generate website code, including HTML, CSS, and JavaScript.
+
+The generated website can be previewed and downloaded as a ZIP file.
 
 ## Features
+
 - AI-powered website generation
 - Multiple website categories
+- Dynamic HTML, CSS, and JavaScript generation
 - Live website preview
 - Download generated websites as ZIP files
+- View previously generated websites
 - Generation history management
-- View and delete previous generations
+- Delete previous generation records
 - Responsive user interface
 
 ## Technologies Used
-- **Frontend:** HTML, CSS, JavaScript
-- **Backend:** Python, Flask
-- **AI Integration:** Google Gemini API
-- **Database:** SQLite
+
+| Technology | Purpose |
+|---|---|
+| Python | Backend programming |
+| Flask | Web framework |
+| HTML5 | Frontend structure |
+| CSS3 | Styling |
+| JavaScript | Frontend interactions |
+| Google Gemini API | AI-powered code generation |
+| SQLite | Database management |
+
+## Supported Website Categories
+
+- Portfolio
+- Business
+- Restaurant
+- College
+- Hospital
+- E-commerce
+- Travel
+- Blog
+- Gym
+- School
 
 ## Project Structure
+
 ```text
 ai-website-generator/
+│
 ├── app.py
 ├── config.py
 ├── requirements.txt
 ├── .env.example
+├── .gitignore
+├── README.md
+│
 ├── app/
-├── generated/
-└── README.md
+│   ├── routes/
+│   ├── services/
+│   ├── database/
+│   ├── templates/
+│   └── static/
+│
+└── generated/
 ```
 
 ## Installation and Setup
 
-1. Clone the repository:
-   `git clone YOUR_REPOSITORY_URL`
+### 1. Clone the Repository
 
-2. Navigate to the project directory:
-   `cd ai-website-generator`
+```bash
+git clone https://github.com/Arshakurakayulu/ai-website-generator.git
+```
 
-3. Create a virtual environment:
-   `python -m venv venv`
+### 2. Navigate to the Project Directory
 
-4. Activate the environment:
-   `venv\Scripts\activate`
+```bash
+cd ai-website-generator
+```
 
-5. Install dependencies:
-   `pip install -r requirements.txt`
+### 3. Create a Virtual Environment
 
-6. Create a `.env` file and add your Gemini API key:
-   `GEMINI_API_KEY=your_api_key`
+```bash
+python -m venv venv
+```
 
-7. Run the application:
-   `python app.py`
+### 4. Activate the Virtual Environment
+
+For Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+### 5. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 6. Configure Environment Variables
+
+Create a `.env` file in the root directory and add your Gemini API key:
+
+```env
+GEMINI_API_KEY=your_api_key_here
+```
+
+### 7. Run the Application
+
+```bash
+python app.py
+```
+
+Open your browser and visit:
+
+```text
+http://127.0.0.1:5000
+```
 
 ## Security
-Never upload your `.env` file or expose your API keys publicly.
+
+- API keys are stored in environment variables.
+- The `.env` file should never be uploaded to GitHub.
+- Sensitive credentials should not be exposed in source code.
+
+## Future Enhancements
+
+- User authentication
+- More website templates
+- Advanced AI customization
+- Cloud deployment
+- Improved website design generation
 
 ## Author
-AI Website Generator Project
+
+**Arsha Kurakayulu**
+
